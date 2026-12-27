@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.log
+.bot-state.json
+bot-state.json
+state/
+wallet.json
+*.key
+transcripts.tar.gz
+.DS_Store
